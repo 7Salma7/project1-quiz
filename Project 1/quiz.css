@@ -1,0 +1,231 @@
+:root {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.039)), url('https://images.unsplash.com/photo-1549057049-7bee8a1c41f4?q=80&w=2346&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-attachment: fixed;
+    background-size: cover;
+    justify-content: space-around;
+}
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 10;
+  padding: 10;
+  color: rgb(127, 57, 185);
+}
+
+
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100rem;
+  max-height: fit-content;
+  padding: 10px;
+}
+
+
+.choice-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+  width: 100%;
+  font-size: 22px;
+  border: 0.1rem solid rgb(123, 55, 138);
+  background-color: rgb(255, 255, 255);
+
+}
+
+.choice-container:hover {
+  background-color: rgb(123, 55, 138);
+  color: rgb(123, 55, 138);
+  cursor: pointer;
+  box-shadow:  0 0 10px rgb(63, 8, 79);
+}
+
+.choice-prefix {
+  display: flex;
+  justify-content: center;
+  width: 30px;
+  background-color:  rgb( 111, 30, 165);
+  color: white;
+  font-size: 20px;
+  margin: 10;
+  padding: 20px;
+}
+
+.choice-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  margin: 10;
+}
+
+h1 {
+  font-size: 50px;
+  display: flex;
+  color: rgb( 111, 30, 165);
+  text-align: center;
+  margin-top: 10px; 
+  margin-bottom: 20px;
+  padding: 20px;
+  border: solid 1px rgb(1, 119, 223);
+  background: rgb(242, 243, 248);
+}
+
+h2 {
+  font-size: 40px;
+  color: rgb(123, 55, 138);
+  text-align: center;
+  margin: 15px;
+  position: center;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  border: solid 1px rgb(255, 255, 255);
+  background: rgb(255, 255, 255);
+}
+
+p {
+  font-size: 25px;
+  font-weight: 700;
+  color: rgb(48, 8, 138);
+  text-align: center;
+  padding: 5px;
+}
+
+.correct {
+  background-color: rgb(0, 255, 0);
+  color: rgb(255, 255, 255);
+}
+
+.incorrect {
+  background-color: rgb(255, 0, 0);
+  color: rgb(255, 255, 255);
+}
+
+/* counter for qustions hud */
+
+#hud {
+    display: flex;
+    justify-content: space-around;
+  }
+
+.hud-prefix {
+  font-size: 50px;
+  text-align: center;
+  color: rgb(111, 30, 165);
+  font-weight: bold;
+  background-color: rgb(255, 255, 255);
+  margin-bottom: 15px;
+}
+
+.hud-main-text {
+  justify-content: center;
+  text-align: center;
+  margin-top: 5px;
+  margin-bottom: 40px;
+}
+
+#score {
+  font-size: 50px;
+  color: rgb(111, 30, 165);
+  font-weight: bold;
+  background-color: rgb(246, 246, 246);
+  justify-content: center;
+}
+
+
+
+/* BUTTONZ */
+.btn {
+  color: rgb(5, 30, 55);
+  font-size: larger;
+  margin-top: 0PX;
+  margin-bottom: 25px;
+  padding: 10PX;
+  font-weight: bold;
+  border-style: solid;
+  border-color: rgb(41, 17, 50);
+  background-color: rgba(244, 235, 246, 0.805);
+  display: flex;
+  border-radius: 50px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: rgb(100, 39, 113);
+  color: rgb(255, 255, 255);
+  cursor: pointer;
+  box-shadow:  0 0 15px rgb(125, 255, 122);
+}
+
+.btn[disabled]:hover {
+  background-color: rgb(69, 173, 199);
+  color: rgb(0, 0, 0);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+
+
+
+
+/** end page **/
+
+#end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+
+#finalScore {
+  font-size: 100px;
+  color: rgb(111, 30, 165);
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  padding: 20px;
+}
+
+
+
+#results {
+  display: flex;
+  flex-direction: column;
+  color: rgb(111, 30, 165);
+  padding: 40px;
+  max-width: 80%;
+  text-align: center;
+  margin-top: 10px;
+
+}
+
+
+
+.answer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: 1px solid rgb(111, 30, 165);
+  border-radius: 15px;
+  background-color: rgba(255, 255, 255, 0.948);
+}
+  
+
+.correct {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
+
+.incorrect {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
